@@ -1,0 +1,235 @@
+.task-detail-main {
+  width: 1235px;
+  height: 590px;
+  background-color: #0079BF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.task-detail-container {
+  width: 1181px;
+  height: 548px;
+  background-color: #FFFFFF;
+  border-radius: 5px;
+  padding: 40px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+/* Кнопка закрытия (крестик) */
+.close-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  font-size: 32px;
+  color: #000000;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.close-button:hover {
+  background-color: #F5F5F5;
+}
+
+/* Название задачи */
+.task-name {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 24px;
+  color: #000000;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #EBECF0;
+}
+
+/* Блок с описанием */
+.description-section {
+  margin-top: 20px;
+}
+
+.description-label {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #000000;
+  margin-bottom: 15px;
+  display: block;
+}
+
+/* Режим просмотра описания */
+.description-view {
+  min-height: 300px;
+  padding: 20px;
+  background-color: #F8F9FA;
+  border: 1px solid #EBECF0;
+  border-radius: 5px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #5E6C84;
+  line-height: 1.5;
+  margin-bottom: 20px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Режим редактирования описания */
+.description-edit {
+  width: 100%;
+  min-height: 300px;
+  padding: 20px;
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  color: #000000;
+  border: 2px solid #0079BF;
+  border-radius: 5px;
+  resize: vertical;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+.description-edit:focus {
+  outline: none;
+  border-color: #005A8C;
+  box-shadow: 0 0 0 2px rgba(0, 121, 191, 0.2);
+}
+
+/* Кнопки */
+.buttons-container {
+  display: flex;
+  gap: 15px;
+}
+
+.edit-button,
+.save-button,
+.cancel-button {
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.edit-button {
+  background-color: #0079BF;
+  color: #FFFFFF;
+}
+
+.edit-button:hover {
+  background-color: #005A8C;
+}
+
+.save-button {
+  background-color: #5AAC44;
+  color: #FFFFFF;
+}
+
+.save-button:hover {
+  background-color: #49852E;
+}
+
+.cancel-button {
+  background-color: #EBECF0;
+  color: #5E6C84;
+  border: 1px solid #D0D0D0;
+}
+
+.cancel-button:hover {
+  background-color: #D0D0D0;
+}
+
+/* Мобильная версия */
+@media (max-width: 1235px) {
+  .task-detail-main {
+    width: 100%;
+    height: auto;
+    min-height: 590px;
+    padding: 20px;
+  }
+  
+  .task-detail-container {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .task-detail-main {
+    padding: 15px;
+  }
+  
+  .task-detail-container {
+    padding: 25px;
+  }
+  
+  .task-name {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .description-label {
+    font-size: 16px;
+  }
+  
+  .description-view,
+  .description-edit {
+    font-size: 16px;
+    min-height: 200px;
+  }
+  
+  .close-button {
+    top: 10px;
+    right: 10px;
+    width: 36px;
+    height: 36px;
+    font-size: 28px;
+  }
+  
+  .edit-button,
+  .save-button,
+  .cancel-button {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .task-detail-container {
+    padding: 20px;
+  }
+  
+  .task-name {
+    font-size: 18px;
+  }
+  
+  .description-view,
+  .description-edit {
+    min-height: 150px;
+    padding: 15px;
+  }
+  
+  .buttons-container {
+    flex-direction: column;
+  }
+  
+  .edit-button,
+  .save-button,
+  .cancel-button {
+    width: 100%;
+  }
+}
